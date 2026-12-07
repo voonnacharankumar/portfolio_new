@@ -3,7 +3,7 @@ export const profile = {
   role: "Software Development Engineer",
   location: "India",
   summary:
-    "Software Development Engineer with 2.5+ years of experience building Java microservices and full-stack applications with AWS, React and TypeScript across payments and shipping domains. I've shipped systems that improved conversion, feature adoption, engagement and operational reliability.",
+    "Software Development Engineer with 2.5+ years shipping full-stack applications and distributed microservices in payments and shipping — turning complex backend systems into measurable wins in conversion, adoption, engagement, and reliability.",
   email: "voonnacharankumar994@gmail.com",
   links: [
     { label: "GitHub", href: "https://github.com/voonnacharankumar" },

@@ -283,7 +283,7 @@ function Contact() {
         <h2 id="contact-title" className="section-title lift">
           Let's build something <span className="gradient-text">reliable</span>
         </h2>
-        <p className="lift-sm">I'm open to SDE roles in backend, payments and distributed systems.</p>
+        <p className="lift-sm">Open to SDE opportunities — would love to connect and chat</p>
         <a className="btn btn-primary lift" href={`mailto:${profile.email}`}>
           {profile.email}
         </a>

@@ -3,7 +3,7 @@ export const profile = {
   role: "Software Development Engineer",
   location: "India",
   summary:
-    "Software Development Engineer with 2+ years of experience building Java microservices and full-stack applications with AWS, React and TypeScript across payments and logistics. I've shipped systems that improved conversion, feature adoption, engagement and operational reliability.",
+    "Software Development Engineer with 2.5+ years of experience building Java microservices and full-stack applications with AWS, React and TypeScript across payments and shipping domains. I've shipped systems that improved conversion, feature adoption, engagement and operational reliability.",
   email: "voonnacharankumar994@gmail.com",
   links: [
     { label: "GitHub", href: "https://github.com/voonnacharankumar" },
@@ -32,7 +32,7 @@ export const experience = [
           "Extended the core returns workflow engine to propagate quality-check data from upstream inspection services to the downstream consumer.",
           "Architected a Java returns quality-check microservice on DynamoDB, SQS/SNS and infrastructure as code, covering ingestion, access-controlled link resolution, versioned event publishing and DLQ reprocessing.",
           "Owned real-time returns-tracking milestones in the shipper-facing UI, with phased delivery coordinated across tracking and front-end teams to hit the India launch date.",
-          "Automated weekly pending-claims alerts to 120+ shippers with an AWS Lambda service, shortening claim-processing time.",
+          "Automated weekly pending-claims alerts to 200+ shippers with an AWS Lambda service, shortening claim-processing time.",
           "Leading India's OTP integration through an event-driven Java pipeline (SQS, Lambda, DynamoDB) delivering ~380K shipment-authentication OTPs daily across shipping aggregators, with partial-batch retries and DLQ redrive.",
           "Translated India-expansion requirements into technical features and delivered every item on the regional launch checklist.",
         ],

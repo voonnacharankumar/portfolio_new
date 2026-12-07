@@ -91,7 +91,7 @@ function Hero({ show3d, reducedMotion }) {
           <span className="gradient-text">{profile.name}</span>
         </h1>
         <p className="hero-role reveal" style={delay(2)}>
-          {profile.role} · Payments · Logistics · Distributed systems
+          {profile.role} · Payments · Shipping · Distributed systems
         </p>
         <p className="hero-summary reveal" style={delay(3)}>
           {profile.summary}

@@ -34,7 +34,7 @@ export const experience = [
           "Owned real-time returns-tracking milestones in the shipper-facing UI, with phased delivery coordinated across tracking and front-end teams to hit the India launch date.",
           "Automated weekly pending-claims alerts to 200+ shippers with an AWS Lambda service, shortening claim-processing time.",
           "Leading India's OTP integration through an event-driven Java pipeline (SQS, Lambda, DynamoDB) delivering ~380K shipment-authentication OTPs daily across shipping aggregators, with partial-batch retries and DLQ redrive.",
-          "Translated India-expansion requirements into technical features and delivered every item on the regional launch checklist.",
+          "Translated India expansion requirements into technical features,completing all technical deliverables for the regional launch.",
         ],
       },
       {

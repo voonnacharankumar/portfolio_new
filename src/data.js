@@ -15,7 +15,7 @@ export const profile = {
 export const stats = [
   { value: "~380K", label: "OTPs delivered daily" },
   { value: "200+", label: "shippers on automated alerts" },
-  { value: "11%", label: "checkout conversion lift" },
+  { value: "4%", label: "checkout conversion lift" },
   { value: "35+", label: "financing plans onboarded" },
 ];
 
@@ -41,7 +41,7 @@ export const experience = [
         name: "Payments",
         period: "April 2025 - November 2025",
         points: [
-          "Integrated processing fees into BNPL offer, total and monthly installment calculations for Tabby and Tamara across payment selection and checkout, lifting conversion by 11%.",
+          "Integrated processing fees into BNPL offer, total and monthly installment calculations for Tabby and Tamara across payment selection and checkout, lifting conversion by 4%.",
           "Led the rollout of an installment-offer comparison table across the UAE, Saudi Arabia, Egypt and Turkey, standardizing lender calculations and growing adoption by 15%.",
           "Uncovered and corrected a three-year-old discrepancy in Egypt offer calculations affecting 10+ offers, unblocking the release.",
           "Onboarded 35+ financing plans by extending configuration and validation flows for provider-specific rules across MENAT.",

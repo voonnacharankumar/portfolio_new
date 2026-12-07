@@ -14,9 +14,9 @@ export const profile = {
 
 export const stats = [
   { value: "~380K", label: "OTPs delivered daily" },
+  { value: "200+", label: "shippers on automated alerts" },
   { value: "11%", label: "checkout conversion lift" },
-  { value: "35+", label: "financing plans onboarded" },
-  { value: "120+", label: "shippers on automated alerts" },
+  { value: "40+", label: "financing plans onboarded" },
 ];
 
 export const experience = [
